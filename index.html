@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SANTX SENSI</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: radial-gradient(circle at top, #8b0000, #000 70%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  animation: bgMove 6s infinite alternate;
+}
+
+@keyframes bgMove {
+  from { filter: brightness(0.9); }
+  to { filter: brightness(1.15); }
+}
+
+/* ENTRADA DA TELA */
+.screen {
+  width: 100%;
+  max-width: 430px;
+  text-align: center;
+  animation: screenIn 1.2s ease forwards;
+}
+
+@keyframes screenIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9) translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* LOGO */
+.logo {
+  font-size: 56px;
+  font-weight: 900;
+  color: #ff0000;
+  margin-bottom: 12px;
+  text-shadow:
+    0 0 15px #ff0000,
+    0 0 40px #ff0000,
+    0 0 70px #ff0000;
+  animation: logoPulse 2.5s infinite ease-in-out;
+}
+
+.logo span {
+  display: block;
+  font-size: 60px;
+}
+
+@keyframes logoPulse {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+.sub {
+  font-size: 20px;
+  letter-spacing: 4px;
+  color: #ff4d4d;
+  margin-bottom: 40px;
+  text-shadow: 0 0 15px red;
+}
+
+/* CAIXA */
+.box {
+  background: rgba(0,0,0,0.95);
+  border-radius: 32px;
+  padding: 40px 26px;
+  border: 3px solid #ff0000;
+  box-shadow:
+    0 0 30px rgba(255,0,0,0.7),
+    inset 0 0 20px rgba(255,0,0,0.4);
+  animation: boxGlow 2s infinite alternate;
+}
+
+@keyframes boxGlow {
+  from { box-shadow: 0 0 25px red; }
+  to { box-shadow: 0 0 55px red; }
+}
+
+/* INPUT */
+.input {
+  width: 100%;
+  padding: 18px;
+  border-radius: 22px;
+  border: 3px solid #ff0000;
+  background: #000;
+  color: #fff;
+  font-size: 16px;
+  outline: none;
+  margin-bottom: 26px;
+  box-shadow: inset 0 0 15px rgba(255,0,0,0.6);
+}
+
+.input::placeholder {
+  color: #cfcfcf;
+}
+
+/* BOTÃO */
+.btn {
+  width: 100%;
+  padding: 18px;
+  border-radius: 26px;
+  border: none;
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+  background: linear-gradient(135deg, #ff0000, #8b0000);
+  cursor: pointer;
+  box-shadow:
+    0 0 25px rgba(255,0,0,0.9),
+    0 0 50px rgba(255,0,0,0.7);
+  animation: btnPulse 1.6s infinite;
+}
+
+@keyframes btnPulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+.btn:hover {
+  filter: brightness(1.2);
+}
+</style>
+</head>
+
+<body>
+
+<div class="screen">
+  <div class="logo">
+    🎯 <span>SANTX</span>
+    <span>SENSI</span>
+  </div>
+
+  <div class="sub">AIM PRECISION 😈</div>
+
+  <div class="box">
+    <input type="password" class="input" placeholder="Digite a senha">
+    <button class="btn">ACESSAR SISTEMA</button>
+  </div>
+</div>
+
+</body>
+</html>
